@@ -6,8 +6,8 @@ The following image describes the architecture and the steps required to solve t
 
 ![image](https://user-images.githubusercontent.com/111457533/186790437-af8b6837-ef0e-41e5-b6f3-6166165474b6.png)
 
-
-
+Crear Service Account con permisos para correr la Vm:
+https://www.youtube.com/watch?v=afPxQTqlMtg
 
 Configuracion de los parametros del job cuando es Json: 
 * https://stackoverflow.com/questions/53216177/http-triggering-cloud-function-with-cloud-scheduler
