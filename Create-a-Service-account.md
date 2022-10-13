@@ -8,3 +8,7 @@ This time the account was named **VMsStartAndStop** and the role assigned is **C
 
 
 ![image](https://user-images.githubusercontent.com/111457533/195590188-e4a93b03-f380-4838-889d-e51c590b7016.png)
+
+
+
+For more details how to set the Service account you can see the next video: https://youtu.be/afPxQTqlMtg?t=490
