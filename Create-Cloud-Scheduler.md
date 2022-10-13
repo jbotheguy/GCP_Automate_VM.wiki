@@ -11,7 +11,7 @@ In the function defined before we need to copy from the Trigger tab **Trigger UR
 **HTTP headers**: 
 It is important to explicit **Content-Type** as **application/json** due to it is not the default option within GCP.
 
-**HTTP Body**:
+**HTTP body**:
 At this point we will define which Virtual Machine we want to turn on, so we must specify the Json with the following parameters that will be sent in the POST. (project_id, zone, instance_name)
 {"project_id":"xxx-dev-xxxx-analytics-xxxx", "zone":"us-central1-a", "instance_name":"myfirstvm"}
 
