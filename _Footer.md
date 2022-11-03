@@ -1,1 +1,1 @@
-For more details how to set the Service account you can see the next video: https://youtu.be/afPxQTqlMtg?t=490
+For more details about how to set the Service account you can see the next video: https://youtu.be/afPxQTqlMtg?t=490
